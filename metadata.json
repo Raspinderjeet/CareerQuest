@@ -1,0 +1,6 @@
+{
+  "name": "CareerPath",
+  "description": "An interactive AI-powered Career Explorer app with personalized skill roadmaps, career discovery, aptitude matching, and cloud-synced progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

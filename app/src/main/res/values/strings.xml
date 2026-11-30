@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CareerPath</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_quiz">Pathfinder</string>
+    <string name="nav_compare">Compare</string>
+    <string name="nav_saved">My Plan</string>
+    <string name="ai_notice_firebase_required">Sample AI Preview — Cloud Gemini AI features require Firebase to be enabled.</string>
+</resources>
